@@ -1,5 +1,5 @@
-# Valor Combined Mod Analyzer - PowerShell Script
-# Developed by: DrValor
+# Deadly Combined Mod Analyzer - PowerShell Script
+# Developed by: Deadly
 # Based on work by: Hadron, TonyNoh, YarpLetapStan
 # Scans Minecraft mods for suspicious patterns and verifies against known databases
 
@@ -861,3 +861,4 @@ Write-Host "   " + ("=" * 50) -ForegroundColor Blue
 Write-Host ""
 Write-Host "Press any key to exit..." -ForegroundColor DarkGray
 $null = $Host.UI.RawUI.ReadKey("NoEcho,IncludeKeyDown")
+
